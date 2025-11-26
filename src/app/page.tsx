@@ -1,4 +1,4 @@
-"use client"
+"use client";
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import NavbarLayoutFloatingOverlay from '@/components/navbar/NavbarLayoutFloatingOverlay/NavbarLayoutFloatingOverlay';
@@ -129,8 +129,6 @@ export default function LandingPage() {
           animationType="slide-up"
           textboxLayout="default"
           className="py-20"
-          titleClassName="text-4xl font-bold"
-          descriptionClassName="text-lg mb-12"
         />
       </div>
 
@@ -199,8 +197,8 @@ export default function LandingPage() {
           animationType="blur-reveal"
           textboxLayout="default"
           className="py-20"
-          titleClassName="text-4xl font-bold"
-          descriptionClassName="text-lg mb-12"
+          textBoxTitleClassName="text-4xl font-bold"
+          textBoxDescriptionClassName="text-lg mb-12"
         />
       </div>
 
